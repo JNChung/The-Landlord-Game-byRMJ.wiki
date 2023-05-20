@@ -4,3 +4,6 @@ fuck you wikiiiiiiiiiiiiiiiiiiiii
 ## ABC
 
 [ ] A
+
+## 酷酷的哦
+github的知識增加了.jpg
